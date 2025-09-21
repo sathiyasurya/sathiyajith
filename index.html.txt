@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+
+<meta charset="utf-8"/>
+
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+<title>Portfolio</title>
+
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+
+<script>
+
+        tailwind.config = {
+
+            darkMode: "class",
+
+            theme: {
+
+                extend: {
+
+                    colors: {
+
+                        primary: "#8A55F7",
+
+                        "background-light": "#FFFFFF",
+
+                        "background-dark": "#10101A",
+
+                    },
+
+                    fontFamily: {
+
+                        display: ["Poppins", "sans-serif"],
+
+                    },
+
+                    borderRadius: {
+
+                        DEFAULT: "1rem",
+
+                    },
+
+                },
+
+            },
+
+        };
+
+    </script>
+
+<style>
+
+        body {
+
+            font-family: 'Poppins', sans-serif;
+
+        }
+
+        .gradient-bg {
+
+            background-image: url('image-44.png');
+
+            background-size: cover;
+
+            background-position: center;
+
+        }
+
+    </style>
+
+</head>
+
+<body class="bg-background-dark text-white font-display">
+
+<div class="min-h-screen">
+
+<header class="fixed top-0 left-0 right-0 z-50 bg-background-dark/80 backdrop-blur-sm">
+
+<div class="container mx-auto px-4 py-4 flex justify-between items-center">
+
+<div class="flex items-center space-x-2">
+
+<div class="bg-white p-2 rounded-full">
+
+<span class="material-icons text-background-dark">code</span>
+
+</div>
+
+<span class="text-xl font-bold">i's</span>
+
+</div>
+
+<nav class="hidden md:flex items-center space-x-8">
+
+<a class="text-white/70 hover:text-white" href="#">Home</a>
+
+<a class="text-white/70 hover:text-white" href="#">About Me</a>
+
+<a class="text-white/70 hover:text-white" href="#">Portfolio</a>
+
+<a class="text-white/70 hover:text-white" href="#">Services</a>
+
+<a class="text-white/70 hover:text-white" href="#">Experience</a>
+
+</nav>
+
+<a class="hidden md:inline-block bg-primary text-white py-2 px-6 rounded-lg font-semibold" href="#contact">Contact</a>
+
+<button class="md:hidden text-white">
+
+<span class="material-icons">menu</span>
+
+</button>
+
+</div>
+
+</header>
+
+<main class="pt-24">
+
+<section class="container mx-auto px-4 py-16 text-center md:text-left">
+
+<div class="md:flex md:items-center">
+
+<div class="md:w-3/5">
+
+<p class="text-lg text-white/80">I'm a</p>
+
+<h1 class="text-5xl md:text-7xl font-bold my-4 leading-tight">
+
+                            FULL STACK<br/>
+
+                            SOFTWARE<br/>
+
+                            DEVELOPER<span class="text-primary">.</span>
+
+</h1>
+
+<button class="bg-white/10 dark:bg-white/10 text-white py-3 px-8 rounded-lg font-semibold border border-white/20 hover:bg-white/20 transition duration-300">
+
+                            Previous Projects
+
+                        </button>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="container mx-auto px-4 py-16">
+
+<div class="flex flex-col md:flex-row items-center gap-12">
+
+<div class="md:w-1/3 relative">
+
+<div class="absolute -top-4 -left-4 w-full h-full border-4 border-primary rounded-lg z-0"></div>
+
+<img alt="Portrait of a smiling young man" class="rounded-lg relative z-10 w-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzk0EslNpMXUuCoCxoC-gL8t_M_jH4IT2g4AQvGwoOcAma7iGpmvQrA6o4twm_GIZj1X3Xyw0Sjms7mE8br6lBftAi5ReSTFjdqaP39Wzp7BvFwxxDxXjGC35RKHlaXQns7UbuM3zSIRstkTJKhvqhEg31KsL0DQSkvNWg4NnJNmCy4BaEXNlbEEcqD3LXZPaNS6x0KHgja4wGywzO-LPfDYZig7rBBPYB-iDcdUQfXqk7lqusHcgfRFaKvOJJFaMMUMCEqccPNzIr"/>
+
+</div>
+
+<div class="md:w-2/3">
+
+<h2 class="text-3xl font-bold mb-4">ABOUT ME</h2>
+
+<p class="text-white/70 mb-6">
+
+                            Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.
+
+                        </p>
+
+<div class="flex space-x-4">
+
+<button class="bg-primary text-white py-3 px-8 rounded-lg font-semibold">HIRE ME</button>
+
+<button class="bg-white/10 dark:bg-white/10 text-white py-3 px-8 rounded-lg font-semibold border border-white/20">Resume</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="container mx-auto px-4 py-16" id="portfolio">
+
+<h2 class="text-3xl font-bold text-center mb-4">PORTFOLIO</h2>
+
+<div class="flex justify-center space-x-4 mb-8">
+
+<button class="bg-white/10 dark:bg-white/10 text-white py-2 px-6 rounded-lg font-semibold border border-white/20">Mobile App</button>
+
+<button class="text-white/70 hover:text-white py-2 px-6">Website</button>
+
+<button class="text-white/70 hover:text-white py-2 px-6">Desktop</button>
+
+<button class="text-white/70 hover:text-white py-2 px-6">Other Projects</button>
+
+</div>
+
+<div class="grid md:grid-cols-2 gap-12">
+
+<div class="space-y-8">
+
+<div>
+
+<p class="text-primary font-semibold mb-2">PROJECT 1</p>
+
+<h3 class="text-2xl font-bold mb-2">Dating Mobile App Design</h3>
+
+<p class="text-white/70 mb-4">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</p>
+
+<a class="text-primary font-semibold flex items-center" href="#">READ MORE <span class="material-icons ml-1">arrow_forward</span></a>
+
+</div>
+
+<img alt="Dating mobile app interface" class="rounded-lg w-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDELP-_lTlikkTh8oRb-y5TXIxdh36OiejLjVc6T11UaCJPayobLKBzfOW8bt-trg1a-W4GJWEKCk8eJoHKRxv2TlrzoZPZrKpIF1NoBBp671GmrXpMdnl48G_SwBgNST02TfXif0hnUf3R1h1Yp5Ab3jLtI_3iq1Uw3MqmeXOM5lCU45Y9obuyaITjEv7zzEKQ4A6VEWqhzC335Z-umoPQHF6pFNDxR82DlU2LJ2vBbd_R4RlXGPpYB3uPNmlUU6x1k5MoNGNwpg2k"/>
+
+<div>
+
+<p class="text-primary font-semibold mb-2">PROJECT 3</p>
+
+<h3 class="text-2xl font-bold mb-2">Fitness Mobile App Design</h3>
+
+<p class="text-white/70 mb-4">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</p>
+
+<a class="text-primary font-semibold flex items-center" href="#">READ MORE <span class="material-icons ml-1">arrow_forward</span></a>
+
+</div>
+
+<img alt="Fitness mobile app interface" class="rounded-lg w-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxql6pnZQnJXIXBKgUuPG2aJnp8nLxAd3CicOhQD4vJ_JcMFhbGaI-syN8yiF9TDfrR7zR5ff-Oep45OtsbXr7Obe5OjC7T_b4Al9Dr7thTojn5OfC6_eTvqJ_B5-BRtjZgspqB1xCqexVE8JIqroUrb_KAmEdWyccKF1eFJ5QgsdtUfp7mGVT3buHO0quV1KKaOUwb6c-EOQ6Ng2Y4oz3bHr9Hd09B1CASfNxt3MML3sZzICw5IIws3iEs321Nz80MzemkTk-grvT"/>
+
+</div>
+
+<div class="space-y-8 mt-0 md:mt-16">
+
+<img alt="E-commerce mobile app interface" class="rounded-lg w-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPLMmhYzJNrJ0YTqeupAod4g78Hw91HhLL2-VgXVkyz3dsrH3tHQUfBWMW2WAU2KhrBJ9QitpsQCyMBMc_BPWKQtCvawX2xkNOBmT2WU9PNZVWQuUC6Xpa8i4TAOkDwXodDWg7G0b9vzi-qqEXQ-C246OHxoY3iaiQT3OR2PsAeBwMRFG_bDWwN691r5mdvHvot6bbtuAkN1mkFL5fZJ4Qyw7JrEBLHL1vyIRNlAXPZuv6Pu7lXjMT9Ey0Oh-w50IgczTAeMqN61JB"/>
+
+<div>
+
+<p class="text-primary font-semibold mb-2">PROJECT 2</p>
+
+<h3 class="text-2xl font-bold mb-2">E-commerce Mobile App Design</h3>
+
+<p class="text-white/70 mb-4">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.</p>
+
+<a class="text-primary font-semibold flex items-center" href="#">READ MORE <span class="material-icons ml-1">arrow_forward</span></a>
+
+</div>
+
+<img alt="Messaging mobile app interface" class="rounded-lg w-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYCoPqsWQbNT16F8Bw6jByRgIgx_sSOFVeg2RsUqBLQluw3-p8SaMzdC-2_H9y2xdFKuJysv5x3zc4MEmcoMVZAsGRWScWef1t2N3CDJIjh8H7BUp1kW5SAODBoDNq2wDo91GAbAGiL0O11UyuidqNQIojXvwU6p78Ij021lDwetoqMqBTDr2rx-STWhn8gAAyhl3sTx3BhMAEH9KbtBi7FIaBElvNb8pZ81FreOvSOG_GH5r--8Atew6PiNhAkF0V2NAsBH-GvN1B"/>
+
+<div>
+
+<p class="text-primary font-semibold mb-2">PROJECT 4</p>
+
+<h3 class="text-2xl font-bold mb-2">Messaging Mobile App Design</h3>
+
+<p class="text-white/70 mb-4">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.</p>
+
+<a class="text-primary font-semibold flex items-center" href="#">READ MORE <span class="material-icons ml-1">arrow_forward</span></a>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="text-center mt-12">
+
+<button class="bg-primary text-white py-3 px-8 rounded-lg font-semibold">View all</button>
+
+</div>
+
+</section>
+
+<section class="container mx-auto px-4 py-16" id="services">
+
+<h2 class="text-3xl font-bold text-center mb-12">SERVICES</h2>
+
+<div class="grid md:grid-cols-2 gap-8">
+
+<div class="bg-white/5 dark:bg-white/5 p-8 rounded-lg border border-white/10">
+
+<div class="flex items-center space-x-4 mb-4">
+
+<div class="bg-primary/20 p-3 rounded-full">
+
+<span class="material-icons text-primary">videocam</span>
+
+</div>
+
+<h3 class="text-xl font-bold">VIDEO EDITING</h3>
+
+</div>
+
+<p class="text-white/70">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type.</p>
+
+</div>
+
+<div class="bg-white/5 dark:bg-white/5 p-8 rounded-lg border border-white/10">
+
+<div class="flex items-center space-x-4 mb-4">
+
+<div class="bg-primary/20 p-3 rounded-full">
+
+<span class="material-icons text-primary">phone_iphone</span>
+
+</div>
+
+<h3 class="text-xl font-bold">MOBILE APP DEVELOPMENT</h3>
+
+</div>
+
+<p class="text-white/70">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type.</p>
+
+</div>
+
+<div class="bg-white/5 dark:bg-white/5 p-8 rounded-lg border border-white/10">
+
+<div class="flex items-center space-x-4 mb-4">
+
+<div class="bg-primary/20 p-3 rounded-full">
+
+<span class="material-icons text-primary">desktop_windows</span>
+
+</div>
+
+<h3 class="text-xl font-bold">DESKTOP APP DEVELOPMENT</h3>
+
+</div>
+
+<p class="text-white/70">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type.</p>
+
+</div>
+
+<div class="bg-white/5 dark:bg-white/5 p-8 rounded-lg border border-white/10">
+
+<div class="flex items-center space-x-4 mb-4">
+
+<div class="bg-primary/20 p-3 rounded-full">
+
+<span class="material-icons text-primary">code</span>
+
+</div>
+
+<h3 class="text-xl font-bold">PROGRAMMING LANGUAGES</h3>
+
+</div>
+
+<p class="text-white/70">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="container mx-auto px-4 py-16" id="experience">
+
+<h2 class="text-3xl font-bold text-center mb-12">EXPERIENCE</h2>
+
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 text-center">
+
+<div class="flex flex-col items-center">
+
+<img alt="AWS logo" class="h-16 mb-2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNAnY2t18F6Xy2ApnBf7nA1O1jiKkl9aXfF2mr5KTONZuw8o-_3cu3uWS2uVIGPiqunV6YqltRs_vkHcV10b2YyKSWdkeuzTeG9XAFtrIiUXBeJJDc2u9C0UDwGlnUdjHeXCkL5nkhou43MYCy6tc8RIIPyQ_Pqaixz-TFJ7MRUAx2wbFdgPAEQeCwDGMeTmMOSQfB5A3qj863jElMkpiJhufjC5zAmKFGlC_L9zasPkHQ0b_ihanrQYq70IrJPMLG3HzKs6Or_MYm"/>
+
+<p class="font-semibold">AWS</p>
+
+</div>
+
+<div class="flex flex-col items-center">
+
+<img alt="CSS3 logo" class="h-16 mb-2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPZegjxIMrlx9-PRyWovMkOfhs9RpRiJEcQUAGy6752280-m7tkRRb7yyztaWmaassGlV2BGqg1RLNXGzoC0c7-Nc_uLt_DQqyuVg0AZyDfqW43czSxh0Nmqu34QTQP4pYT0tAqNgHLr8GQWUr7BHloPCOYmyiLbW4Qbf6qdAWQyjC603ujFiTzXOxB2wXzONLo6O8eTzHruUxmKGVZqhm8dQQzUMMcRwf03fVhwTOOWFiia0vWIDnmVOMr2GxjesTO0Hn2xCmx1ab"/>
+
+<p class="font-semibold">CSS3</p>
+
+</div>
+
+<div class="flex flex-col items-center">
+
+<img alt="ReactJS logo" class="h-16 mb-2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8xlWBXJmO7yyAmQ3Ikxyx9z3So2vfPT3IV3Pf_v_jU8nA6XSb5SysGninQ8oJKvihd_iKnZiYhwYAzB-l3FI1gJWvnCCwJpUBnS772Mmq357vzCd71sg5TpDEE3-IVjwM2vubyU7cW1J3WBlQyDmGlNFUT24uvIlHmJWwAjQqmRCVE5BbqUo8w8QjlxHsJxMaUlnS64aIgxmqdC2zU5bVxfEk8Du6hrAdKYNXRXfJPAnm0sjHhZupIAtIH6P1Vv3nR5OC7lPBPaa4"/>
+
+<p class="font-semibold">ReactJS</p>
+
+</div>
+
+<div class="flex flex-col items-center">
+
+<img alt="HTML logo" class="h-16 mb-2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7blOmpOlpvoCni966AkaVJinuSzRU938J728YedfEaP7y9mR63xQ2tjx0-XRS68BkmwuJVmPrlV9ISQChxR0mT6kQaEudE1qo7ukZQ9Izx0sfZVshusWRgZL7wut_Onhp6cfDqcLZpggiyRMHDLKtdBRq81EnlQ7V58nWAhceIm0gWwDgc53HFiwJe-diNqGHhwVLFJ3cjF8ikuP4ZqLhusDNJJkn-DEtz8h4piY7GlB2snzzovbTerGsukfuz1mxP8eZL5aDOcAq"/>
+
+<p class="font-semibold">HTML</p>
+
+</div>
+
+<div class="flex flex-col items-center">
+
+<img alt="Java logo" class="h-16 mb-2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeQAAl3snOpnhOLq5msTO8ycQBbc9UjEs7a97tHc2OvTxA3_dZefwhHl_Ion27mvP7WleiAnmy7EPcL6wN4GisI-rWMbSB46TlHnHY9AF_8_sLFcHXMgB0WV-AuXlqipHOyhkipuUkNHeT4i4HYfK7MEUkks3xnKdMzRFkPUluLZl0I2GSM7KFPjos8IXCJh9ShcXVm7Fl1ufbRU1vu6qmxm98vky4oiKBmGznmV9w-IcHK3eQBpr9SZ2LIE5RcAlsPXJELPTGqIER"/>
+
+<p class="font-semibold">JAVA</p>
+
+</div>
+
+<div class="flex flex-col items-center">
+
+<img alt="JavaScript logo" class="h-16 mb-2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBF3GcpEOKL-cbP0hvDkiY0jNelIfRLNHhf_ylfwR6WEsXYh_nQBYSDKdOFq8yH6LNzv3uhdOeuJIz40Q2D6oVwxyh1y6pXSwhaTxLQTLxgj1cejw9LGkWo_WpwfB7F1QvtVNKbMA-j-m-6LS6StW-oxOTDRhk6GAKp44NVmb1ZEFH0JOYJzfb_Nhq2IFiBezSb4ilMFz_GzDGKij531mP_8A8c6nraCiB68Ck1OzUf3o9xdVNTGXBSXF8-hqihqYiQ5vydiXtUBPzP"/>
+
+<p class="font-semibold">JavaScript</p>
+
+</div>
+
+<div class="flex flex-col items-center col-start-1 lg:col-start-auto">
+
+<img alt="Node.js logo" class="h-16 mb-2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRduzsmhFwI68qMZ9e4AwMj3JoMAjblt0J8BnBYK14X9VAbl-mhG_JdOdYoZgxKWlc_RVF-5kYmRVXcx1U7s2O8xrmqT5s5AphtPuo4WWZ-CKWCqjYNBCx3beP_18-gXZELyvyAtOhu_QV6sLuXteXNgdEp28_7Ku2UGQYzyTsSFMN76q41YMk58jj08lZdk1O4K8RKSCWSNaHu8vm6EVUWnTn9gad0KGSOIYhmSySfz4CxetV6gM6czJqJ4CCTsjY157yOTpAy6Sl"/>
+
+<p class="font-semibold">Node.JS</p>
+
+</div>
+
+<div class="flex flex-col items-center">
+
+<img alt="Python logo" class="h-16 mb-2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkOij4zILO5O-gSq1H_Lt2jQQtW6N13VFxu1aF9vNIByTzXvyVsixHhW50g8NlOPauFmD_BsrhPq_mhz0e92-giB4IdOCUZ7bTPLG5GawpYapt_h80WbCmC3fiTZubrOSUWlPAgLu2pBNFbUB0v35U53u-d2Eek4P-ErxwC9HSl_LwTA28WiF5MGLNvvDqDH18G018D9SuOjpuTUoaQygyOJIAJ_Z5h5g5sVLzmrm_OJaR9-fkLSvVkhhSMnh3dReZoWYmjXUrTTfH"/>
+
+<p class="font-semibold">Python</p>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+<footer class="gradient-bg" id="contact">
+
+<div class="container mx-auto px-4 py-16">
+
+<h2 class="text-3xl font-bold text-center mb-12">CONTACT</h2>
+
+<div class="flex flex-col md:flex-row gap-12">
+
+<div class="md:w-1/2 space-y-6">
+
+<h3 class="text-2xl font-bold">Drop Me a Message</h3>
+
+<p class="text-white/70">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's.</p>
+
+<div class="flex items-center space-x-4">
+
+<span class="material-icons text-primary">phone</span>
+
+<span>+92 3088572631</span>
+
+</div>
+
+<div class="flex items-start space-x-4">
+
+<span class="material-icons text-primary mt-1">location_on</span>
+
+<span>A-1234, Abc Town, Mcpurkhs, Sindh, Sindh Pakistan</span>
+
+</div>
+
+</div>
+
+<div class="md:w-1/2">
+
+<form class="space-y-4">
+
+<input class="w-full bg-white/10 dark:bg-white/10 border-white/20 rounded-lg p-3 text-white placeholder-white/50 focus:ring-primary focus:border-primary" placeholder="Name" type="text"/>
+
+<input class="w-full bg-white/10 dark:bg-white/10 border-white/20 rounded-lg p-3 text-white placeholder-white/50 focus:ring-primary focus:border-primary" placeholder="Email" type="email"/>
+
+<textarea class="w-full bg-white/10 dark:bg-white/10 border-white/20 rounded-lg p-3 text-white placeholder-white/50 focus:ring-primary focus:border-primary" placeholder="Message" rows="4"></textarea>
+
+<button class="w-full bg-primary text-white py-3 rounded-lg font-semibold" type="submit">Send</button>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="bg-black/20">
+
+<div class="container mx-auto px-4 py-6 flex flex-col md:flex-row justify-between items-center">
+
+<div class="flex items-center space-x-2 mb-4 md:mb-0">
+
+<div class="bg-white p-2 rounded-full">
+
+<span class="material-icons text-background-dark">code</span>
+
+</div>
+
+<span class="text-xl font-bold">i's</span>
+
+</div>
+
+<p class="text-white/70 text-sm mb-4 md:mb-0">2022 - Fisto Studio, All rights reserved</p>
+
+<div class="flex space-x-4">
+
+<a class="text-white/70 hover:text-white" href="#"><img alt="Facebook icon" class="h-6" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCK_RCaTh0IxGNNfDaYKTs6hdTXbr143zo4H3kVDXv66itMtqsrHro5cFdsRI6FK3ZEUENErk1NWCIiRXEqMefGFdCJNUixTS3RK3MchXMP1o5wHzDrldoklSqqNa9JpzjqfE2PT1xZ4cXkBq4XqUD7fyCknV8Gj3Olu7U6GJMs5wZD_MbY3-6TD_gIiT4Ndsad_1OTsBFESgGGslbkNHRnJug2TTK_P4NKNt0l-laNxywCNWErS7W2rUSv1aDQILfoHBeWTy5HnY5g"/></a>
+
+<a class="text-white/70 hover:text-white" href="#"><img alt="Instagram icon" class="h-6" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3ta5D4vWdpf7HnyxsZYetRDXG-NoFQeBIVYvhBjETsK5HQEYcouDQUJEgrC6l3bLVNHJZBr8lD6IhXyp2dYlUN6sQgG3VS_s6tVG1VREtdCBW0zHO184O5GBQTC7Nq7P980zc2ZAYSPa-IcqDAF-YYiShSoKBcDwk7qM71CXQWD7GUaRz7gJiVDa3cZ2kY0Ide_GsXtA7i2A1v-2fcZIY8k3II5u3x6h_GdYJ3Oi6s8UEbKZB6A8uBzznvoF4lbXkLN_1gQ82nIkU"/></a>
+
+<a class="text-white/70 hover:text-white" href="#"><img alt="LinkedIn icon" class="h-6" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuomWWdrgVWwuNUaJSSgn-H4t08NAWiMX8zSOKq5BJbKrPutQN6BO4k-xVtvaVw42q3rCT3HzJutZqNeI32EjK8a_RpeIJP6uIcUf6PDkBXuYeq7O5MfUALVQUmSME4jGa-EH8W0RyuUrwUbQJPCTNmmv7ynk8qooMLk1M1RuqJOSaaHV_OvKhNFfMNzcUyNhZwEG4ZP7_GylIUbe3JzKkmWyjk2M7HfTyVGcVNMUZ00Q3xZKPb6KoZ214rpXRJo9K4F2JXpeqcSPO"/></a>
+
+<a class="text-white/70 hover:text-white" href="#"><img alt="Dribbble icon" class="h-6" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoadw8ax85HFvy4Ysd_5zE_MMUpNh5bNMlbO3vDuqvsY26U4LDu2dDTu4to2vtxWfjsW4Vvatr53avqqPq1gEEdhiCB8O4sDB0lUH5OOkygIrAcoy_8SPhxQysm6xuuAz-kDO_B6RAE_esfTiR-2BYPvKhmkKZtZ4uWkovqI4XwlNI6LD3m5dvKxKUfQDjsoTJY8SvXdbVwzAJHbk-bjTbsSuM3K8nVdgCNBeWyrO0lh1LoivyXvcZ8R4BjGxUnOqpHQBVasXOSAHl"/></a>
+
+</div>
+
+</div>
+
+</div>
+
+</footer>
+
+</div>
+
+
+
+</body></html>
